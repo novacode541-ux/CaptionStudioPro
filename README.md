@@ -28,3 +28,5 @@ python caption_studio.py
 
 
 "Licensed under GNU GPL v3 Copyright (C) 2026 NovaCode"
+
+<img width="1197" height="908" alt="caption_studio_pro 1 2" src="https://github.com/user-attachments/assets/a4ea6d7c-4ed4-4080-b603-6aedc4f9689a" />
