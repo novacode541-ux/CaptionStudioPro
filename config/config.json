@@ -1,0 +1,31 @@
+{
+  "font_size": 32,
+  "font_color": "#ffffff",
+  "bg_color": "#000000",
+  "language": "en",
+  "font_family": "Arial",
+  "speed": 1.6,
+  "opacity": 0.7630681818181819,
+  "theme": "dark",
+  "model_size": "base",
+  "noise_gate": 0.01003787878787879,
+  "task": "transcribe",
+  "device": "auto",
+  "mic_device_index": null,
+  "loop_device_index": null,
+  "audio_mode": "Microphone",
+  "profanity_filter": false,
+  "profanity_words": [
+    "badword1",
+    "badword2"
+  ],
+  "show_visualizer": 0,
+  "pause_transcription_on_hide": true,
+  "ai_learning": true,
+  "max_history": 80,
+  "overlay_x": 313,
+  "overlay_y": 766,
+  "overlay_w": 1262,
+  "overlay_h": 230,
+  "show_waveform": 0
+}
